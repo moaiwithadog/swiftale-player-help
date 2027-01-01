@@ -4,7 +4,7 @@
 
 [![Platform: Windows](https://img.shields.io/badge/platform-Windows-blue)]
 
-> **ダウンロード**: [BOOTH 先行無料体験版（PLモード限定）](https://moaiwithadog.booth.pm/items/8573923) / [Steam ストアページ](https://store.steampowered.com/app/4801500)（近日登場）
+> **ダウンロード**: [フル版（先行販売版）](https://moaiwithadog.booth.pm/items/9572427) / [無料体験版（PLモード限定）](https://moaiwithadog.booth.pm/items/8573923)
 > **開発記録**: [note — SWIFTALE PLAYER 開発記録](https://note.com/moaiwithadog/m/mb055bf531d89)
 
 ---
@@ -18,7 +18,7 @@
 | [ワールド作成とGMのしくみ](./gm-and-creation.md) | ワールド・キャンペーン・セッションの作り方、セッション強度・シナリオシードなど GM のしくみ |
 | [プレイ操作と設定](./operations.md) | プレイ画面の操作、世界線分岐、リプレイ出力、設定画面、一括初期化 |
 | [ライセンス / クレジット](./notices.md) | OSS・素材・フォントのライセンスと AI 利用通知 |
-| [リリース状況・更新履歴](./release-status.md) | 配信状況（BOOTH 先行無料体験版 / Steam 近日登場）・リリース予定・バージョンごとの更新内容 |
+| [リリース状況・更新履歴](./release-status.md) | 配信状況（BOOTH フル版・無料体験版）・バージョンごとの更新内容 |
 | [既知の不具合一覧](./known-issues.md) | 現在把握している不具合・制限事項 |
 
 ---
@@ -56,7 +56,7 @@ SWIFTALE PLAYER(スイフテイルプレイヤー) は、生成AIにゲームマ
 
 無料の体験版を BOOTH で公開しています。
 
-**[→ SWIFTALE PLAYER 先行無料体験版（PLモード限定）](https://moaiwithadog.booth.pm/items/8573923)**
+**[→ SWIFTALE PLAYER 無料体験版（PLモード限定）](https://moaiwithadog.booth.pm/items/8573923)**
 
 体験版は、世界観やPCの追加ができません(初期設定分のみ使用可能)。また、「世界線分岐」機能はロックしています。
 
@@ -138,7 +138,7 @@ PCのステータスは、3つだけ。
 ダウンロードしたインストーラを実行し、アプリを起動します。
 タイトル画面が表示されたら起動成功です。
 
-現在ダウンロードして遊べるのは BOOTH の先行無料体験版（PLモード限定）です。Steam はストアページのみ公開中で、「近日登場」状態です。
+フル版（先行販売版）と無料体験版を BOOTH で配信しています。個人制作のため発行元の署名がなく、Windows の警告が出ることがあります。BOOTH の公式ページから入手したファイルであることを確かめ、「詳細情報」→「実行」で進めてください。
 
 ### Step 2. 生成AI(LLM) を設定する
 
@@ -167,7 +167,7 @@ GM として使える LLM は **Ollama（ローカル）** と **クラウド AP
 それぞれの違い・選び方・具体的な設定手順（API キー取得・推奨モデル・トラブル対処）は、
 **[→ LLM セットアップガイド](./llm-setup.md)** にまとめています。
 
-**おすすめ**：物語の質を重視するなら **Claude**（`claude-haiku-4-5`）、コスト・手軽さ重視なら **Gemini**（`gemini-2.5-flash`）。
+**おすすめ**：クラウド API なら **Claude**（`claude-haiku-4-5-20251001`）か **Gemini**（`gemini-helium`）。どちらも初期設定のモデルです。費用を抑えたい場合の選択肢は、セットアップガイドの「どのプロバイダを選ぶか」にあります。
 ローカル（Ollama）で遊ぶなら **`gemma4:e4b`** 以上を推奨します（`gemma4:e2b` は品質・安定性に難があり非推奨）。
 
 クラウド API の各プロバイダの“味”はこんな感じです（あくまで目安）。
@@ -175,9 +175,9 @@ GM として使える LLM は **Ollama（ローカル）** と **クラウド AP
 | プロバイダ | 特記事項 |
 |---|---|
 | Anthropic Claude | 表現力が抜群で動作も安定。**いちばんのおすすめ。** 利用料は少し高いかな。 |
-| Google Gemini | Googleの誇る対応力。低コストで手軽。ちょっと適当なところもあるみたい。 |
+| Google Gemini | Googleの誇る対応力。待ち時間も短め。ちょっと適当なところもあるみたい。 |
 | xAI Grok | X(旧Twitter)由来の知識量。意外と律儀かも。 |
-| OpenAI | 生成AIの元祖。ただし本アプリでは出力が不安定になりやすく、**現時点では非推奨**です。 |
+| OpenAI | 生成AIの元祖。低コストだけど、話が長引くことがあるみたい。 |
 
 ---
 
